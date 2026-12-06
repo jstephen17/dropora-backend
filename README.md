@@ -21,14 +21,6 @@ npm install
 
 ### Usage
 
-```javascript
-// Example of interacting with the API (conceptual)
-const api = require('./api');
-
-async function getContent(id) {
-  const content = await api.getContentById(id);
-  console.log(content);
-}
-
-getContent(123);
+```bash
+npm run start
 ```
